@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brunette · Mostrador de antojos en Villa Devoto</title>
+<meta name="description" content="Pastelería y sandwichería de Villa Devoto desde 2012. La vidriera, la carta, las cajas de regalo y el catering, para retirar en Llavallol o Asunción.">
+<meta property="og:image" content="https://brunette-devoto.vercel.app/img/og.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Brunette, mostrador de antojos: tus antojos, a un toque">
+<meta property="og:url" content="https://brunette-devoto.vercel.app/">
+<meta property="og:title" content="Brunette · Mostrador de antojos en Villa Devoto">
+<meta property="og:description" content="La vidriera, la carta, las cajas de regalo y el catering, en un solo lugar.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brunette">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://brunette-devoto.vercel.app/img/og.jpg?v=1">
+<meta name="theme-color" content="#2F4A3B">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<script>(function(){var d=document.documentElement;d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('con-intro');})();</script>
+<link rel="preload" href="fonts/italiana-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bodoni-moda-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/p-matilda.webp" as="image" fetchpriority="high">
+<link rel="preload" href="img/p-lemon.webp" as="image">
+<link rel="preload" href="img/p-pavlova.webp" as="image">
+<link rel="modulepreload" href="js/app.js?v=1">
+<link rel="stylesheet" href="css/fuentes.css?v=1">
+<link rel="stylesheet" href="kit/kit.css?v=1">
+<link rel="stylesheet" href="css/brunette.css?v=1">
+</head>
+<body>
+
+<!-- intro: la persiana verde del local, pintada, que sube -->
+<div class="intro" aria-hidden="true">
+  <div class="persiana"><p class="persiana__txt"><span>Mostrador</span><span><i>de</i> Antojos</span></p></div>
+</div>
+
+<a class="saltar" href="#main">Ir al contenido</a>
+
+<!-- barra de desktop: aparece al pasar el hero -->
+<header class="barra" aria-label="Navegación">
+  <a class="barra__logo" href="#inicio" aria-label="Brunette, ir al inicio"><img src="img/logo-brunette.svg" alt="" width="715" height="200"></a>
+  <nav class="barra__links" aria-label="Secciones">
+    <a href="#historia">Desde 2012</a><a href="#caja">Armá tu caja</a><a href="#carta">La carta</a><a href="#catering">Catering</a><a href="#locales">Los locales</a>
+  </nav>
+  <button class="barra__pedido" type="button" data-kit-open="carrito">Tus antojos <span class="barra__n" data-n>0</span></button>
+</header>
+
+<!-- el sello de la carta = botón de menú -->
+<button class="sello" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu" data-menu>
+  <img src="img/sello.svg" alt="" width="280" height="230">
+  <span class="sello__mas" aria-hidden="true"></span>
+</button>
+
+<nav class="menu" id="menu" hidden aria-label="Menú">
+  <div class="menu__hoja">
+    <img class="menu__logo" src="img/logo-brunette.svg" alt="Brunette" width="715" height="200">
+    <ol>
+      <li><a href="#inicio"><small>01.</small> La vidriera</a></li>
+      <li><a href="#historia"><small>02.</small> Desde 2012</a></li>
+      <li><a href="#caja"><small>03.</small> Armá tu caja</a></li>
+      <li><a href="#carta"><small>04.</small> La carta</a></li>
+      <li><a href="#catering"><small>05.</small> Catering y eventos</a></li>
+      <li><a href="#locales"><small>06.</small> Los locales</a></li>
+    </ol>
+    <p class="menu__pie">Todos los días · 7:30 a 20:00 hs</p>
+    <button class="menu__cerrar" type="button" data-menu-cerrar>Cerrar</button>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- ============ 01 · HERO: LA VIDRIERA ============ -->
+<section class="vitrina-hero" id="inicio" aria-label="La vidriera de Brunette">
+  <header class="vh__cab">
+    <p class="estado"><span class="estado__punto"></span><span data-estado-general>Abierto hoy hasta las 20:00 hs</span></p>
+    <h1 class="vh__logo">
+      <img src="img/logo-crema.svg" alt="Brunette" width="715" height="200" fetchpriority="high">
+      <img class="vh__sub" src="img/logo-mostrador-oro.svg" alt="Mostrador de antojos" width="740" height="55">
+    </h1>
+  </header>
+  <div class="vitrina" data-kit-ph="no">
+    <div class="vitrina__vidrio">
+      <p class="vitrina__frase">¿Qué se te antoja hoy? <span>Tocá uno</span></p>
+      <div class="estante" data-estante="0"></div>
+      <div class="estante" data-estante="1"></div>
+      <svg class="vitrina__brillo" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M8 0 L20 0 L6 100 L-6 100Z"/><path d="M24 0 L27 0 L13 100 L10 100Z"/></svg>
+      <div class="ficha" role="dialog" aria-label="Antojo elegido" hidden>
+        <button class="ficha__x" type="button" aria-label="Cerrar">×</button>
+        <p class="ficha__cat"></p>
+        <p class="ficha__nom"></p>
+        <p class="ficha__desc"></p>
+        <div class="ficha__pie"><p class="ficha__precio"></p><div class="ficha__accion"></div></div>
+      </div>
+    </div>
+    <div class="vitrina__base">
+      <a class="tag" href="#carta">Ver la carta</a>
+      <a class="link-oro" href="#caja">Armá tu caja de regalo</a>
+      <p class="vitrina__dir">Llavallol 4202 · Asunción 4185 · <b>Beiró 3278 · muy pronto</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 · DE UN MOSTRADOR A TRES ============ -->
+<section class="historia" id="historia" aria-labelledby="historia-t">
+  <div class="historia__cab cinta-in">
+    <p class="kicker">Desde 2012 · Villa Devoto</p>
+    <h2 class="titulo" id="historia-t">De un mostrador a tres <i>hijos de panadero</i></h2>
+    <p class="bajada">Fede y su hermana Vale traían el oficio de casa. En 2012 abrieron un mostrador en Asunción; después llegó el café de Llavallol. Y la tercera persiana ya está pintada.</p>
+  </div>
+  <div class="persianas" data-arrastre>
+    <article class="local-card" style="--d:0">
+      <figure class="local-card__foto">
+        <img src="img/l-asuncion-420.webp" srcset="img/l-asuncion-420.webp 420w, img/l-asuncion-720.webp 720w" sizes="(min-width:1100px) 380px, 78vw" alt="La fachada verde de Brunette en Asunción 4185" width="560" height="637" loading="lazy" decoding="async">
+        <span class="local-card__cortina" aria-hidden="true"></span>
+        <img class="local-card__antes" src="img/l-2012-360.webp" alt="El mostrador de Asunción en 2012, con el cartel marrón" width="360" height="380" loading="lazy" decoding="async">
+      </figure>
+      <div class="local-card__txt"><p class="local-card__anio">2012</p><h3>El mostrador</h3><p>Asunción 4185. Donde empezó todo: tortas, sándwiches y el vitel toné del barrio.</p></div>
+    </article>
+    <article class="local-card" style="--d:1">
+      <figure class="local-card__foto">
+        <img src="img/l-llavallol-420.webp" srcset="img/l-llavallol-420.webp 420w, img/l-llavallol-720.webp 720w" sizes="(min-width:1100px) 380px, 78vw" alt="La esquina de ladrillo del café Brunette en Llavallol 4202, con mesas en la vereda" width="560" height="736" loading="lazy" decoding="async">
+        <span class="local-card__cortina" aria-hidden="true"></span>
+      </figure>
+      <div class="local-card__txt"><p class="local-card__anio">Después</p><h3>El café</h3><p>Llavallol 4202. La esquina con mesas en la vereda para quedarse a merendar.</p></div>
+    </article>
+    <article class="local-card local-card--pronto" style="--d:2">
+      <figure class="local-card__foto">
+        <img src="img/l-beiro-420.webp" srcset="img/l-beiro-420.webp 420w, img/l-beiro-720.webp 720w" sizes="(min-width:1100px) 380px, 78vw" alt="La persiana verde pintada de Brunette en Beiró 3278, todavía en obra" width="560" height="665" loading="lazy" decoding="async">
+        <span class="local-card__cortina" aria-hidden="true"></span>
+        <span class="local-card__sticker" aria-hidden="true">Muy pronto</span>
+      </figure>
+      <div class="local-card__txt"><p class="local-card__anio">Ahora</p><h3>Beiró 3278</h3><p>Se suponía que era un secreto. Ya está la persiana; falta poco.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 03 · WOW: LA CAJA CON MOÑO ============ -->
+<section class="caja-sec" id="caja" aria-labelledby="caja-t">
+  <div class="caja-sec__cab cinta-in">
+    <p class="kicker">Antojos para regalar</p>
+    <h2 class="titulo" id="caja-t">Armá tu caja <i>y la cerramos con moño</i></h2>
+    <p class="caja-sec__bajada" data-bajada>Elegí hasta 6 antojos. Tocá uno para sumarlo; tocalo en la caja para sacarlo.</p>
+  </div>
+  <div class="caja-escena" data-kit-ph="no">
+    <div class="caja" data-caja>
+      <div class="caja__fondo">
+        <svg class="caja__puntilla" aria-hidden="true"></svg>
+        <div class="caja__huecos"></div>
+      </div>
+      <div class="caja__tapa" aria-hidden="true">
+        <img class="tapa__logo" src="img/logo-brunette.svg" alt="" width="715" height="200">
+        <span class="cinta-v"></span><span class="cinta-h"></span>
+        <svg class="mono" viewBox="0 0 240 172" aria-hidden="true">
+          <path class="mono__cola" d="M112 88 C102 114 88 140 70 166 L86 158 L94 172 C108 142 118 114 124 90Z"/>
+          <path class="mono__cola" d="M128 88 C138 114 152 140 170 166 L154 158 L146 172 C132 142 122 114 116 90Z"/>
+          <path class="mono__lazo" d="M120 76 C96 30 30 10 18 46 C8 80 70 98 120 86Z"/>
+          <path class="mono__lazo" d="M120 76 C144 30 210 10 222 46 C232 80 170 98 120 86Z"/>
+          <path class="mono__pliegue" d="M120 80 C98 58 58 48 42 58 C64 62 94 72 120 84Z"/>
+          <path class="mono__pliegue" d="M120 80 C142 58 182 48 198 58 C176 62 146 72 120 84Z"/>
+          <path class="mono__luz" d="M108 60 C88 36 50 22 34 36 C52 30 82 40 104 64Z"/>
+          <path class="mono__luz" d="M132 60 C152 36 190 22 206 36 C188 30 158 40 136 64Z"/>
+          <rect class="mono__nudo" x="104" y="66" width="32" height="28" rx="11"/>
+        </svg>
+      </div>
+      <div class="etiqueta" aria-live="polite">
+        <span class="etiqueta__ojal"></span>
+        <p class="etiqueta__top" data-cuenta>0 de 6</p>
+        <p class="etiqueta__total" data-total>$ 0</p>
+      </div>
+    </div>
+    <div class="bandeja" role="list" aria-label="Antojos para la caja" data-arrastre></div>
+    <div class="caja-acciones">
+      <button class="tag tag--cinta" type="button" data-cerrar disabled>Cerrar con moño</button>
+      <button class="link-oro" type="button" data-vaciar>Empezar de nuevo</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 · LA CARTA ============ -->
+<section class="carta-sec" id="carta" aria-labelledby="carta-t">
+  <div class="hoja">
+    <header class="hoja__cab cinta-in">
+      <img class="hoja__logo" src="img/logo-brunette.svg" alt="" width="715" height="200" loading="lazy">
+      <h2 class="titulo" id="carta-t">La carta <i>todo elaborado artesanalmente</i></h2>
+      <p class="hoja__nota">Lo que tiene <span class="mas-mini" aria-hidden="true">+</span> se pide para retirar en el local que elijas. Las bebidas se toman en el café.</p>
+    </header>
+    <div class="hoja__cuerpo">
+      <div class="carta" data-kit="carta" aria-busy="true"></div>
+      <aside class="hoja__foto" aria-hidden="true">
+        <div class="hoja__marco"><img class="hoja__ilus" src="img/ilus.svg" alt="" width="840" height="280" loading="lazy"><img alt="" data-foto-carta hidden width="520" height="520"></div>
+        <p class="hoja__foto-txt" data-foto-txt></p>
+      </aside>
+    </div>
+    <nav class="hoja__pie" aria-label="Secciones de la carta">
+      <button type="button" class="hoja__nav" data-carta-mover="-1">← Anterior</button>
+      <button type="button" class="hoja__nav" data-carta-mover="1">Siguiente →</button>
+      <a class="link-oro hoja__qr" href="carta/">La carta del QR, siempre al día</a>
+    </nav>
+  </div>
+</section>
+
+<!-- ============ 05 · CATERING ============ -->
+<section class="catering" id="catering" aria-labelledby="catering-t">
+  <figure class="catering__foto">
+    <img src="img/c-fiestas-560.webp" srcset="img/c-fiestas-560.webp 560w, img/c-fiestas-900.webp 900w" sizes="(min-width:1100px) 46vw, 100vw" alt="Una mesa de fiestas vista desde arriba: arrollados, vitel toné, ensaladas, empanadas y scons" width="640" height="800" loading="lazy" decoding="async">
+  </figure>
+  <div class="catering__txt">
+    <div class="cinta-in">
+      <p class="kicker">Catering y eventos</p>
+      <h2 class="titulo" id="catering-t">La mesa <i>la ponemos nosotros</i></h2>
+    </div>
+    <p class="bajada">Cumpleaños, bautismos, comuniones, la oficina o las fiestas: bocados dulces y salados, tortas y menús armados para tu grupo.</p>
+    <div class="menus" data-arrastre>
+      <article class="menu-card">
+        <p class="menu-card__k">Menú de fiestas · 10 personas</p>
+        <h3>Lo salado</h3>
+        <p>Matambre, ensalada rusa, arrollado primavera, tabule, vitel toné con figacitas, empanadas, scons con salmón, pitas y 24 mini empanaditas.</p>
+        <p class="menu-card__precio">Referencia: $ 188.660 <small>· precio de 2025, consultá el de este año</small></p>
+      </article>
+      <article class="menu-card">
+        <p class="menu-card__k">Mesa dulce de fiestas</p>
+        <h3>Lo dulce</h3>
+        <p>Pan dulce de frutos secos, almendras con chocolate, alfajorcitos, mini key lime, mini pavlovas, copitos y un budín.</p>
+        <p class="menu-card__precio">Referencia: $ 78.120 <small>· precio de 2025, consultá el de este año</small></p>
+      </article>
+    </div>
+    <div class="catering__acciones">
+      <button class="tag" type="button" data-presupuesto>Pedí tu presupuesto</button>
+      <button class="link-oro" type="button" data-encargar-fiestas>Encargá el menú de fiestas</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 · LOS LOCALES ============ -->
+<section class="locales" id="locales" aria-labelledby="locales-t">
+  <div class="locales__info">
+    <div class="cinta-in">
+      <p class="kicker">Los locales</p>
+      <h2 class="titulo" id="locales-t">Pasá por el mostrador</h2>
+    </div>
+    <div class="sedes" role="group" aria-label="Elegí un local">
+      <button class="sede" type="button" data-sede="llavallol" aria-pressed="true"><b>El café</b><span>Llavallol 4202</span></button>
+      <button class="sede" type="button" data-sede="asuncion" aria-pressed="false"><b>El mostrador</b><span>Asunción 4185</span></button>
+      <button class="sede" type="button" data-sede="beiro" aria-pressed="false"><b>Muy pronto</b><span>Beiró 3278</span></button>
+    </div>
+    <div class="sede-info" aria-live="polite">
+      <p class="estado sede-info__estado"><span class="estado__punto" data-punto></span><span data-sede-estado>Abierto ahora</span></p>
+      <p class="sede-info__dias" data-sede-dias>Lunes a domingo</p>
+      <p class="sede-info__horario" data-sede-horario>8:00 a 20:00 hs</p>
+      <p class="sede-info__que" data-sede-que>Café para quedarse, con mesas en la vereda.</p>
+      <div class="sede-info__acciones">
+        <button class="tag" type="button" data-sede-pedir>Pedir para retirar acá</button>
+        <a class="link-oro" data-sede-wa href="https://wa.me/5491134874831" target="_blank" rel="noopener">WhatsApp del café</a>
+        <a class="link-oro" data-sede-llegar href="https://www.google.com/maps/search/?api=1&amp;query=Llavallol+4202+Villa+Devoto" target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+    </div>
+  </div>
+  <div class="mapa" id="mapa" role="region" aria-label="Mapa de los locales de Brunette en Villa Devoto"></div>
+</section>
+
+</main>
+
+<footer class="pie" id="pie">
+  <div class="pie__arriba">
+    <img class="pie__logo" src="img/logo-crema.svg" alt="Brunette" width="715" height="200" loading="lazy">
+    <div class="pie__cols">
+      <div><p class="pie__t">El café</p><p>Llavallol 4202<br>Todos los días · 8:00 a 20:00 hs</p><a href="https://wa.me/5491134874831" target="_blank" rel="noopener">WhatsApp 11 3487-4831</a></div>
+      <div><p class="pie__t">El mostrador</p><p>Asunción 4185<br>Todos los días · 7:30 a 20:00 hs</p><a href="https://wa.me/5491162216639" target="_blank" rel="noopener">WhatsApp 11 6221-6639</a></div>
+      <div><p class="pie__t">Seguinos</p><a href="https://www.instagram.com/brunette.mostradordeantojos/" target="_blank" rel="noopener">@brunette.mostradordeantojos</a><a href="carta/">La carta del QR</a><a href="admin/">Panel del dueño</a></div>
+    </div>
+  </div>
+  <p class="pie__credito">Sitio desarrollado por <a href="https://alejomfernandez.com.ar" target="_blank" rel="noopener">Alejo Martín Fernández</a></p>
+</footer>
+
+<!-- popup: presupuesto de catering -->
+<dialog class="pop" id="pop-presupuesto" aria-labelledby="pp-t">
+  <form class="pop__caja" method="dialog" novalidate>
+    <button class="pop__x" type="button" value="cancel" aria-label="Cerrar" data-cerrar-pop>×</button>
+    <p class="kicker">Catering y eventos</p>
+    <h2 class="pop__t" id="pp-t">Pedí tu presupuesto</h2>
+    <fieldset class="pop__tipos"><legend>¿Para qué es?</legend>
+      <label><input type="radio" name="tipo" value="Cumpleaños" checked><span>Cumpleaños</span></label>
+      <label><input type="radio" name="tipo" value="Bautismo o comunión"><span>Bautismo o comunión</span></label>
+      <label><input type="radio" name="tipo" value="Empresa"><span>Empresa</span></label>
+      <label><input type="radio" name="tipo" value="Fiestas"><span>Fiestas</span></label>
+    </fieldset>
+    <div class="pop__fila">
+      <label class="pop__campo"><span>Fecha</span><input type="date" name="fecha"></label>
+      <label class="pop__campo"><span>Personas</span><input type="number" name="personas" inputmode="numeric" min="1" max="300" placeholder="20"></label>
+    </div>
+    <label class="pop__campo"><span>Tu nombre</span><input type="text" name="nombre" autocomplete="name" required></label>
+    <label class="pop__campo"><span>¿Algo más? <small>(opcional)</small></span><textarea name="msg" rows="2" placeholder="Dulce, salado, tortas, sin TACC…"></textarea></label>
+    <button class="tag pop__enviar" type="submit">Seguir por WhatsApp</button>
+  </form>
+</dialog>
+
+<div class="aviso" role="status" aria-live="polite" hidden></div>
+
+<script type="module" src="js/app.js?v=1"></script>
+</body>
+</html>

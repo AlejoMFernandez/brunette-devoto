@@ -1,0 +1,690 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "brunette",
+ "nombre": "Brunette",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491162216639",
+ "instagram": "brunette.mostradordeantojos",
+ "prefijoPedido": "BR",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo-brunette.svg",
+  "logoPanel": "img/logo-crema.svg",
+  "logoClaro": "img/logo-crema.svg",
+  "isotipo": "img/isotipo.png",
+  "favicon": "img/favicon.png",
+  "colores": {
+   "fondo": "#F8F5EF",
+   "superficie": "#FFFFFF",
+   "texto": "#1B2E26",
+   "primario": "#1B2E26",
+   "sobrePrimario": "#F8F5EF",
+   "acento": "#EBCFBF",
+   "sobreAcento": "#1B2E26",
+   "borde": "#E3D6C2"
+  },
+  "fuentes": {
+   "titulos": "'Italiana', Georgia, serif",
+   "texto": "'Hanken Grotesk', system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "recta",
+   "sombra": "suave",
+   "borde": "1px",
+   "mayusculas": true
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": false,
+  "admin": true,
+  "cartaQR": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "07:30",
+    "20:00"
+   ]
+  ],
+  "mar": [
+   [
+    "07:30",
+    "20:00"
+   ]
+  ],
+  "mie": [
+   [
+    "07:30",
+    "20:00"
+   ]
+  ],
+  "jue": [
+   [
+    "07:30",
+    "20:00"
+   ]
+  ],
+  "vie": [
+   [
+    "07:30",
+    "20:00"
+   ]
+  ],
+  "sab": [
+   [
+    "07:30",
+    "20:00"
+   ]
+  ],
+  "dom": [
+   [
+    "07:30",
+    "20:00"
+   ]
+  ]
+ },
+ "sucursales": [
+  {
+   "id": "llavallol",
+   "nombre": "Café · Llavallol",
+   "direccion": "Llavallol 4202",
+   "barrio": "Villa Devoto",
+   "whatsapp": "5491134874831",
+   "mapa": "https://maps.app.goo.gl/?q=Brunette+Llavallol+4202",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "asuncion",
+   "nombre": "Mostrador · Asunción",
+   "direccion": "Asunción 4185",
+   "barrio": "Villa Devoto",
+   "whatsapp": "5491162216639",
+   "mapa": "https://maps.app.goo.gl/?q=Brunette+Asuncion+4185",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:00"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:00"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:00"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:00"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:00"
+     ]
+    ],
+    "sab": [
+     [
+      "07:30",
+      "20:00"
+     ]
+    ],
+    "dom": [
+     [
+      "07:30",
+      "20:00"
+     ]
+    ]
+   }
+  }
+ ],
+ "pedidos": {
+  "salidas": [
+   "mercadopago",
+   "efectivo",
+   "whatsapp"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0,
+  "sinPrecio": "a_confirmar",
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 15,
+   "asap": true
+  },
+  "encargo": {
+   "anticipacionHoras": 24,
+   "diasAdelante": 30,
+   "franjas": [
+    {
+     "id": "manana",
+     "nombre": "Mañana",
+     "desde": "08:00",
+     "hasta": "13:00"
+    },
+    {
+     "id": "tarde",
+     "nombre": "Tarde",
+     "desde": "15:00",
+     "hasta": "20:00"
+    }
+   ]
+  }
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  },
+  "efectivo": {
+   "porDia": {
+    "lun": 10,
+    "mar": 10,
+    "mie": 10,
+    "jue": 10,
+    "vie": 10,
+    "sab": 10,
+    "dom": 10
+   }
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "bebidas-calientes",
+    "nombre": "Bebidas calientes"
+   },
+   {
+    "id": "bebidas-frias",
+    "nombre": "Bebidas frías"
+   },
+   {
+    "id": "tortas",
+    "nombre": "Tortas",
+    "bajada": "Por porción. Consultá disponibilidad."
+   },
+   {
+    "id": "dulces",
+    "nombre": "Dulces",
+    "bajada": "Budines por porción, alfajores y scons."
+   },
+   {
+    "id": "facturas",
+    "nombre": "Facturas",
+    "bajada": "Hojaldre de manteca, todos los días."
+   },
+   {
+    "id": "cuadrados",
+    "nombre": "Cuadrados"
+   },
+   {
+    "id": "salados",
+    "nombre": "Salados"
+   },
+   {
+    "id": "fiestas",
+    "nombre": "Fiestas",
+    "especial": true,
+    "desde": "2026-12-01",
+    "hasta": "2026-12-24",
+    "avisoDias": 40,
+    "anticipacionHoras": 72,
+    "bajada": "Menús para 10 personas, por encargo."
+   }
+  ],
+  "productos": [
+   {
+    "id": "ristretto",
+    "categoria": "bebidas-calientes",
+    "nombre": "Ristretto",
+    "precio": 3200
+   },
+   {
+    "id": "expresso",
+    "categoria": "bebidas-calientes",
+    "nombre": "Expresso",
+    "precio": 3300
+   },
+   {
+    "id": "cafe-doble",
+    "categoria": "bebidas-calientes",
+    "nombre": "Café doble",
+    "precio": 4800
+   },
+   {
+    "id": "cafe-con-leche",
+    "categoria": "bebidas-calientes",
+    "nombre": "Café con leche",
+    "precio": 6400
+   },
+   {
+    "id": "capuccino",
+    "categoria": "bebidas-calientes",
+    "nombre": "Capuccino",
+    "precio": 5400
+   },
+   {
+    "id": "submarino",
+    "categoria": "bebidas-calientes",
+    "nombre": "Submarino",
+    "precio": 5800
+   },
+   {
+    "id": "jarrito",
+    "categoria": "bebidas-calientes",
+    "nombre": "Jarrito",
+    "precio": 3400
+   },
+   {
+    "id": "te",
+    "categoria": "bebidas-calientes",
+    "nombre": "Té",
+    "precio": 3400
+   },
+   {
+    "id": "te-con-leche",
+    "categoria": "bebidas-calientes",
+    "nombre": "Té con leche",
+    "precio": 3500
+   },
+   {
+    "id": "leche-vegetal",
+    "categoria": "bebidas-calientes",
+    "nombre": "Leche vegetal",
+    "precio": 1600,
+    "descripcion": "Adicional para cualquier café."
+   },
+   {
+    "id": "iced-coffee",
+    "categoria": "bebidas-frias",
+    "nombre": "Iced coffee",
+    "precio": 6500
+   },
+   {
+    "id": "limonada",
+    "categoria": "bebidas-frias",
+    "nombre": "Limonada con menta y jengibre",
+    "precio": 4800
+   },
+   {
+    "id": "jugo-naranja",
+    "categoria": "bebidas-frias",
+    "nombre": "Jugo de naranja",
+    "precio": 4900
+   },
+   {
+    "id": "agua",
+    "categoria": "bebidas-frias",
+    "nombre": "Agua",
+    "precio": 3200
+   },
+   {
+    "id": "agua-gas",
+    "categoria": "bebidas-frias",
+    "nombre": "Agua con gas",
+    "precio": 3200
+   },
+   {
+    "id": "gaseosa",
+    "categoria": "bebidas-frias",
+    "nombre": "Gaseosa lata",
+    "precio": 3600
+   },
+   {
+    "id": "smoothie-frutos",
+    "categoria": "bebidas-frias",
+    "nombre": "Smoothie de frutos",
+    "precio": 5600
+   },
+   {
+    "id": "smoothie-leche",
+    "categoria": "bebidas-frias",
+    "nombre": "Smoothie con leche",
+    "precio": 5800
+   },
+   {
+    "id": "chocotorta",
+    "categoria": "tortas",
+    "nombre": "Chocotorta",
+    "precio": 9700
+   },
+   {
+    "id": "mousse-dos-chocolates",
+    "categoria": "tortas",
+    "nombre": "Mousse de chocolate blanco y negro",
+    "precio": 9500
+   },
+   {
+    "id": "mousse-ganache",
+    "categoria": "tortas",
+    "nombre": "Mousse de chocolate con ganache y almendras",
+    "precio": 9300,
+    "descripcion": "Con caramelo."
+   },
+   {
+    "id": "tiramisu",
+    "categoria": "tortas",
+    "nombre": "Tiramisú",
+    "precio": 8500
+   },
+   {
+    "id": "lemon-pie",
+    "categoria": "tortas",
+    "nombre": "Lemon pie",
+    "precio": 9500,
+    "descripcion": "Crema de limón y merengue quemado.",
+    "foto": "img/p-lemon.webp"
+   },
+   {
+    "id": "crumble-manzana",
+    "categoria": "tortas",
+    "nombre": "Crumble de manzana",
+    "precio": 9500
+   },
+   {
+    "id": "rogelito",
+    "categoria": "tortas",
+    "nombre": "Rogelito",
+    "precio": 7200
+   },
+   {
+    "id": "cheesecake-frutos-rojos",
+    "categoria": "tortas",
+    "nombre": "Cheesecake con frutos rojos",
+    "precio": 9200
+   },
+   {
+    "id": "cheesecake-pistacho",
+    "categoria": "tortas",
+    "nombre": "Cheesecake de pistachos",
+    "precio": 12300
+   },
+   {
+    "id": "key-lime",
+    "categoria": "tortas",
+    "nombre": "Key lime pie",
+    "precio": 10500
+   },
+   {
+    "id": "torta-matilda",
+    "categoria": "tortas",
+    "nombre": "Torta Matilda",
+    "precio": 15000,
+    "descripcion": "Chocolate, dulce de leche y merengue.",
+    "foto": "img/p-matilda.webp"
+   },
+   {
+    "id": "budin-limon",
+    "categoria": "dulces",
+    "nombre": "Budín de limón y semillas de chía",
+    "precio": 5600,
+    "descripcion": "Porción."
+   },
+   {
+    "id": "budin-choc",
+    "categoria": "dulces",
+    "nombre": "Budín de chocolate con chips",
+    "precio": 5600,
+    "descripcion": "Porción.",
+    "foto": "img/p-budin.webp"
+   },
+   {
+    "id": "alfajor-choc",
+    "categoria": "dulces",
+    "nombre": "Alfajor de chocolate con dulce de leche, bañado",
+    "precio": 5700
+   },
+   {
+    "id": "alfajor-almendras",
+    "categoria": "dulces",
+    "nombre": "Alfajor de almendras con dulce de leche",
+    "precio": 5800
+   },
+   {
+    "id": "alfajor-sable",
+    "categoria": "dulces",
+    "nombre": "Alfajor sablé",
+    "precio": 3200
+   },
+   {
+    "id": "alfajor-maicena",
+    "categoria": "dulces",
+    "nombre": "Alfajor de maicena con dulce de leche",
+    "precio": 3600
+   },
+   {
+    "id": "scon-naranja",
+    "categoria": "dulces",
+    "nombre": "Scon de naranja con chips de chocolate",
+    "precio": 4700
+   },
+   {
+    "id": "medialuna",
+    "categoria": "facturas",
+    "nombre": "Medialuna de manteca",
+    "precio": 1600
+   },
+   {
+    "id": "croissant",
+    "categoria": "facturas",
+    "nombre": "Croissant",
+    "precio": 5000
+   },
+   {
+    "id": "croissant-pastelera",
+    "categoria": "facturas",
+    "nombre": "Croissant con pastelera",
+    "precio": 5200
+   },
+   {
+    "id": "roll-canela",
+    "categoria": "facturas",
+    "nombre": "Roll de canela",
+    "precio": 6100,
+    "foto": "img/p-rollchoc.webp"
+   },
+   {
+    "id": "danesa",
+    "categoria": "facturas",
+    "nombre": "Danesa",
+    "precio": 6400,
+    "descripcion": "Consultá los rellenos del día.",
+    "foto": "img/p-danesa.webp"
+   },
+   {
+    "id": "brownie",
+    "categoria": "cuadrados",
+    "nombre": "Cuadrado brownie con nuez",
+    "precio": 11500
+   },
+   {
+    "id": "carrot",
+    "categoria": "cuadrados",
+    "nombre": "Cuadrado de carrot cake",
+    "precio": 8200
+   },
+   {
+    "id": "coco",
+    "categoria": "cuadrados",
+    "nombre": "Cuadrado de coco con dulce de leche",
+    "precio": 11500
+   },
+   {
+    "id": "frola-membrillo",
+    "categoria": "cuadrados",
+    "nombre": "Cuadrado de pasta frola de membrillo",
+    "precio": 7400
+   },
+   {
+    "id": "frola-batata",
+    "categoria": "cuadrados",
+    "nombre": "Cuadrado de pasta frola de batata",
+    "precio": 7000
+   },
+   {
+    "id": "ricota",
+    "categoria": "cuadrados",
+    "nombre": "Cuadrado de ricota",
+    "precio": 10100
+   },
+   {
+    "id": "scon-queso",
+    "categoria": "salados",
+    "nombre": "Scon de queso",
+    "precio": 7800,
+    "descripcion": "Con dip de queso crema y ciboulette.",
+    "foto": "img/p-scons.webp"
+   },
+   {
+    "id": "medialuna-jyq",
+    "categoria": "salados",
+    "nombre": "Medialuna rellena con jamón y queso",
+    "precio": 3100
+   },
+   {
+    "id": "croissant-jyq",
+    "categoria": "salados",
+    "nombre": "Croissant relleno con jamón y queso",
+    "precio": 7300,
+    "foto": "img/p-croissant.webp"
+   },
+   {
+    "id": "tostadas-dip",
+    "categoria": "salados",
+    "nombre": "Tostadas con dip de mermelada y queso crema",
+    "precio": 8000
+   },
+   {
+    "id": "tostada-palta",
+    "categoria": "salados",
+    "nombre": "Tostada con palta, huevo revuelto y tomates cherry",
+    "precio": 9300
+   },
+   {
+    "id": "tostado-arabe-jyq",
+    "categoria": "salados",
+    "nombre": "Tostado de pan árabe con jamón y queso",
+    "precio": 8600
+   },
+   {
+    "id": "tostado-arabe-qyt",
+    "categoria": "salados",
+    "nombre": "Tostado de pan árabe con queso y tomate",
+    "precio": 8600
+   },
+   {
+    "id": "tostado-campo-jyq",
+    "categoria": "salados",
+    "nombre": "Tostado de pan de campo con jamón y queso",
+    "precio": 9000
+   },
+   {
+    "id": "tostado-campo-qyt",
+    "categoria": "salados",
+    "nombre": "Tostado de pan de campo con queso y tomate",
+    "precio": 9000
+   },
+   {
+    "id": "tostado-chipa",
+    "categoria": "salados",
+    "nombre": "Tostado de chipá",
+    "precio": 12000,
+    "descripcion": "Con jamón y queso, o con queso, tomate y pesto de albahaca.",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "fosforito",
+    "categoria": "salados",
+    "nombre": "Fosforito con jamón y queso",
+    "precio": 5000
+   },
+   {
+    "id": "menu-fiestas",
+    "categoria": "fiestas",
+    "nombre": "Menú de fiestas para 10",
+    "precio": null,
+    "descripcion": "Matambre de cerdo, ensalada rusa, arrollado primavera, tabule, vitel toné con figacitas, empanadas, scons con salmón, pitas y 24 mini empanaditas. Precio de 2025 de referencia: $188.660."
+   },
+   {
+    "id": "mesa-dulce-fiestas",
+    "categoria": "fiestas",
+    "nombre": "Mesa dulce de fiestas",
+    "precio": null,
+    "descripcion": "Pan dulce de frutos secos, almendras con chocolate, alfajorcitos, mini key lime, mini pavlovas, copitos y un budín. Precio de 2025 de referencia: $78.120."
+   }
+  ]
+ },
+ "textos": {
+  "tuPedido": "Tus antojos",
+  "verPedido": "Ver tus antojos",
+  "carritoVacio": "Todavía no se te antojó nada.",
+  "carritoVacioSub": "Sumá lo que quieras y lo retirás en el local que elijas.",
+  "enviarPedido": "Enviar pedido",
+  "pedidoListo": "¡Listo! Ya está tu pedido"
+ }
+}
